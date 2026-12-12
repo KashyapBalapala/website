@@ -10,7 +10,7 @@ export const DATA = {
   description:
     "Software engineer building distributed systems, cloud integrations, and AI-powered applications.",
   summary:
-    "Software engineer with 3+ years of experience designing distributed systems, cloud integrations, and AI-powered applications.\n\nI've built backend services processing 10K+ daily transactions, reduced pipeline latency by 35%, and maintained 95% service reliability at scale — mostly through retry orchestration, validation pipelines, and observability across microservices.\n\nCurrently deepening expertise in applied AI and ML systems, with hands-on projects in RAG, forecasting, and generative AI.",
+    "Backend engineer with 3+ years of experience building distributed services, event-driven systems and cloud data pipelines in Node.js and Python. Built integration services processing 10K+ daily transactions, cut pipeline latency by 35% and lifted transaction success rates to 95%. Also building applied AI systems, with hands-on projects in RAG, forecasting and generative AI.",
   avatarUrl: "/me.jpeg",
 
   navbar: [
@@ -55,12 +55,12 @@ export const DATA = {
       start: "Apr 2025",
       end: "Present",
       bullets: [
-        "Designed distributed backend services processing 10K+ daily transactions across inbound, outbound, and incremental sync workflows.",
-        "Reduced data-ingestion latency by 35% by architecting scalable cloud pipelines across AWS S3 and Azure Blob.",
-        "Improved service reliability to 95% through retry orchestration, validation pipelines, and automated recovery.",
-        "Cut debugging time by 40% by building structured observability and logging across microservices.",
-        "Built RabbitMQ-based async workflows handling 4K messages/day, reducing inter-service coupling.",
-        "Reduced production environment refresh failures by introducing structured migration scripts and recovery runbooks, cutting post-refresh breakages and speeding recovery.",
+        "Built backend integration services in Node.js/TypeScript syncing 10K+ daily transactions with enterprise systems (SAP and IBM Maximo), covering inbound, outbound and incremental delta-sync flows.",
+        "Designed cloud ingestion pipelines across AWS S3 and Azure Blob, cutting document-processing latency by 35%.",
+        "Raised the integration success rate to 95% by adding idempotent retries, request validation and automated failure recovery.",
+        "Set up an event-driven architecture on RabbitMQ handling 4K messages a day, which separated services and moved slow work off the request path.",
+        "Standardised error logging and trace analysis across integration services, cutting mean debugging time by 40%.",
+        "Built versioned migration scripts and runbooks for environment refreshes, which cut post-deploy breakages and sped up recovery.",
       ],
     },
     {
