@@ -10,7 +10,7 @@ export const DATA = {
   description:
     "Software engineer building distributed systems, cloud integrations, and AI-powered applications.",
   summary:
-    "Software engineer with 3+ years of experience designing distributed systems, cloud integrations, and AI-powered applications.\n\nI've built SAP ERP pipelines processing 10K+ daily transactions, reduced system latency by 35%, and maintained 95% service reliability at scale — mostly through retry orchestration, validation pipelines, and observability across microservices.\n\nCurrently deepening expertise in applied AI and ML systems, with hands-on projects in RAG, forecasting, and generative AI.",
+    "Software engineer with 3+ years of experience designing distributed systems, cloud integrations, and AI-powered applications.\n\nI've built backend services processing 10K+ daily transactions, reduced pipeline latency by 35%, and maintained 95% service reliability at scale — mostly through retry orchestration, validation pipelines, and observability across microservices.\n\nCurrently deepening expertise in applied AI and ML systems, with hands-on projects in RAG, forecasting, and generative AI.",
   avatarUrl: "/me.jpeg",
 
   navbar: [
@@ -55,12 +55,12 @@ export const DATA = {
       start: "Apr 2025",
       end: "Present",
       bullets: [
-        "Designed distributed SAP ERP integrations processing 10K+ daily transactions across inbound, outbound, and delta-sync workflows.",
-        "Reduced document-processing latency by 35% by architecting scalable cloud ingestion pipelines across AWS S3 and Azure Blob.",
-        "Improved system reliability to 95% through retry orchestration, validation pipelines, and automated recovery safeguards.",
+        "Designed distributed backend services processing 10K+ daily transactions across inbound, outbound, and incremental sync workflows.",
+        "Reduced data-ingestion latency by 35% by architecting scalable cloud pipelines across AWS S3 and Azure Blob.",
+        "Improved service reliability to 95% through retry orchestration, validation pipelines, and automated recovery.",
         "Cut debugging time by 40% by building structured observability and logging across microservices.",
-        "Designed RabbitMQ-based async workflows handling 4K messages/day, reducing inter-service coupling.",
-        "Reduced production environment refresh failures in SAP integration services by introducing structured migration scripts and refresh runbooks.",
+        "Built RabbitMQ-based async workflows handling 4K messages/day, reducing inter-service coupling.",
+        "Reduced production environment refresh failures by introducing structured migration scripts and recovery runbooks, cutting post-refresh breakages and speeding recovery.",
       ],
     },
     {
